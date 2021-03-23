@@ -12,5 +12,6 @@ TODO:
 - [ ] nxpo_res_program
 - [ ] nxpo_res_program_allocation
 - [ ] budget_control_revision + test script
+- [ ] budget_plan_revision
 - [ ] carry forward case - http://redmine.ecosoft.co.th:10083/projects/nxpo/wiki/19-03-2021_Budget_Carry_forward
 - [ ] Job Order
